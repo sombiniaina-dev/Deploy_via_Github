@@ -1,0 +1,30 @@
+{
+  "ville": "Sydney",
+  "pays": "AU",
+  "lat": -33.8688,
+  "lon": 151.2093,
+  "date_extraction": "2026-12-05",
+  "heure_extraction": "21",
+  "timestamp_utc": "2026-12-05T21:14:08",
+  "source": "openweather_air_pollution",
+  "raw_response": {
+    "list": [
+      {
+        "main": {
+          "aqi": 1
+        },
+        "components": {
+          "co": 80.77,
+          "no": 1.36,
+          "no2": 3.39,
+          "o3": 23.11,
+          "so2": 2.43,
+          "pm2_5": 8.42,
+          "pm10": 18.88,
+          "nh3": 0.28
+        },
+        "dt": 1796505248
+      }
+    ]
+  }
+}
