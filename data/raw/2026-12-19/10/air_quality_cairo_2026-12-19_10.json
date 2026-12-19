@@ -1,0 +1,30 @@
+{
+  "ville": "Cairo",
+  "pays": "EG",
+  "lat": 30.0444,
+  "lon": 31.2357,
+  "date_extraction": "2026-12-19",
+  "heure_extraction": "10",
+  "timestamp_utc": "2026-12-19T10:28:20",
+  "source": "openweather_air_pollution",
+  "raw_response": {
+    "list": [
+      {
+        "main": {
+          "aqi": 4
+        },
+        "components": {
+          "co": 200.04,
+          "no": 2.33,
+          "no2": 7.62,
+          "o3": 87.77,
+          "so2": 15.82,
+          "pm2_5": 34.73,
+          "pm10": 111.02,
+          "nh3": 0.28
+        },
+        "dt": 1797676100
+      }
+    ]
+  }
+}
